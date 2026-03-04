@@ -2,7 +2,6 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>Chính sách quyền riêng tư - NgonMangDi</title>
 </head>
 <body>
   <h1>CHÍNH SÁCH QUYỀN RIÊNG TƯ</h1>
